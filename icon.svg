@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="SeaweedFS">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#16483a"/>
+  <path d="M69 176c31 1 42-24 42-49 0-30 10-48 34-58-5 22 9 39 9 57 0 25-17 45-43 52" fill="none" stroke="#bcf0cc" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+  <path d="M145 181c23-6 36-22 40-45 4 22-2 39-16 51" fill="none" stroke="#78d3a4" stroke-linecap="round" stroke-width="9"/>
+</svg>
